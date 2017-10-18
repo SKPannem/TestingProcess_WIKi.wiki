@@ -14,7 +14,7 @@
   * 
 
 * QA
-  * [Orchestration](https://smxplus-orch-service-qa.aws.na.sysco.net/orch/swagger-ui.html):https://smxplus-orch-service-qa.aws.na.sysco.net/orch/swagger-ui.html
+  * []():
   * 
 * PROD
   * [](): 
